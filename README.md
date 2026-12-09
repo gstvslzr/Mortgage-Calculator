@@ -6,7 +6,7 @@ Gus+ Mortgage Calculator
 
 ## Features
 
-_List the main features here._
+<!-- MGP-TODO: list the main features here -->
 
 ## Requirements
 
@@ -18,7 +18,7 @@ Download the `.html` file and open it in your browser. No install or server requ
 
 ## Usage
 
-_Describe how to use the app (screenshots help)._
+Open `Gus-Mortgage-Calculator-v26.10.01.html` in your browser.
 
 ## Changelog
 
